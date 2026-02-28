@@ -1,0 +1,24 @@
+# Auto Subtitle — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# IMPORTANT: All packages must be installed for the arm64 Python interpreter.
+# Do NOT mix arm64 and x86_64 packages.
+
+# UI framework
+PySide6>=6.6.0
+
+# Offline transcription engine
+faster-whisper>=1.0.0
+
+# PyInstaller for packaging
+pyinstaller>=6.0.0
+pyinstaller-hooks-contrib>=2024.0
+
+# Audio/video processing (required by faster-whisper)
+av>=12.0.0
+
+# ML inference backends (installed as faster-whisper dependencies)
+# ctranslate2>=4.0.0
+# onnxruntime>=1.17.0
+# tokenizers>=0.15.0
+# huggingface-hub>=0.20.0
